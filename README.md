@@ -3,7 +3,7 @@
 A full-featured Kanban board built with React + Vite + JavaScript.
 
 ## Live Demo
-> Deploy to Vercel: `vercel --prod` from project root
+> Deploy to Vercel: `https://kanbanboardlivetikesh.netlify.app/` from project root
 
 ---
 
